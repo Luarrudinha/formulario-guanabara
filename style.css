@@ -1,0 +1,170 @@
+/* =========================
+   RESET BÁSICO
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   CABEÇALHO
+   ========================= */
+.cabecalho {
+    background-color: rgb(75, 128, 110);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin: 0;
+}
+
+/* =========================
+   BODY
+   ========================= */
+body {
+    height: 100vh;
+}
+
+/* =========================
+   CONTAINER PRINCIPAL
+   ========================= */
+.container {
+    display: flex;
+    height: calc(100vh - 80px);
+
+}
+
+/* =========================
+   FORMULÁRIO (lado esquerdo)
+   ========================= */
+.formulario {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centraliza horizontal */
+    align-items: center;     /* centraliza vertical */
+    background-color: #f2f2f2;
+}
+
+/* CAIXA DO FORMULÁRIO */
+.formulario > div {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* TÍTULO */
+.formulario h2 {
+    margin-bottom: 20px;
+}
+
+/* LABEL */
+.formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* INPUT */
+.formulario input {
+    width: 80%;   /*muda o tamanho do campo*/
+    border-radius: 4px;
+    border: 1px solid #999;
+
+    padding: 8px;
+    margin-top: 5px;
+}
+
+/* BOTÃO */
+.formulario button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 150px;
+    cursor: pointer;
+}
+
+.formulario form{
+    width: 100%;
+    max-width: 120px; /* 🔥 tamanho bonito */
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* espaço entre os campos */}
+
+/* MENSAGEM */
+#msg {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* =========================
+   PDF (lado direito)
+   ========================= */
+.pdf {
+    width: 50%;
+    position: relative;
+    background: #333;
+}
+
+.pdf iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* =========================
+   TEXTO SOBRE O PDF
+   ========================= */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: black;
+    font-size: 14px;
+}
+
+.overlay p {
+    margin-bottom: nowrap;
+}
+#pdf-nome {
+    position: absolute;
+    top: 285px;
+    left: 220px;
+    width: 360px;
+}
+
+#pdf-nascimento {
+    position: nowrap;
+    top: 350px;
+    left: 220px;
+}
+
+#pdf-nacionalidade {
+    position: absolute;
+    top: 340px;
+    left: 220px;
+}
+
+#pdf-cidade {
+    position: absolute;
+    top: 400px;
+    left: 220px;
+}
+
+#pdf-email {
+    position: absolute;
+    top: 430px;
+    left: 220px;
+}
+
+#pdf-telefone {
+    position: absolute;
+    top: 480px;
+    left: 220px;
+}
